@@ -3,6 +3,19 @@
   "name": "1) 最初の文字列をキーボードから入力しString型の変数str1に代入する。 2) 2つ目の文字列をキーボードから入力しString型の変数str2に代入する。 3) 文字列",
   "createdAt": "2026-12-17T03:59:41.367Z",
   "filename": "275c5da7-4ae0-46a2-8ada-b3435bd586af.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "3dbbd387-ffb8-44c6-b0a8-d9b5e68cf6eb",
+      "role": "user",
+      "content": "1) 最初の文字列をキーボードから入力しString型の変数str1に代入する。 \n2) 2つ目の文字列をキーボードから入力しString型の変数str2に代入する。 \n3) 文字列 str1 の中で最後に現れる、文字列 str2 と同じ部分を探し、その開始位置を変数posに代入。 \n4) 書き換え可能な文字列(sb) を作成する。その際、str1 の最初から pos の前までの文字列を小文字に変\n換した文字列で初期化する。 \n5) sb に、str2 を大文字に変換した文字列を追加する。 \n6) sbを表示する \n\nこれをJavaでかいた",
+      "status": "pending",
+      "model": "gemini-3.8-flash-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T03:59:43.242Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
